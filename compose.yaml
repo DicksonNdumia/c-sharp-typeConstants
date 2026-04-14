@@ -1,0 +1,7 @@
+﻿services:
+  typeconstants:
+    image: typeconstants
+    build:
+      context: .
+      dockerfile: TypeConstants/Dockerfile
+
